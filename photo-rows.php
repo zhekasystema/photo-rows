@@ -7,7 +7,7 @@
  * Requires PHP: 7.4
  * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
- * Plugin URI: https://github.com/zhekasystema/photo-rows
+ * Plugin URI: https://github.com/zhekasystema/wp-photo-rows
  * License: GPL-2.0-or-later
  * Text Domain: photo-rows
  * Update URI: false

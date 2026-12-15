@@ -38,7 +38,7 @@
 
 ### Установка
 
-1. Скачайте zip из [Releases](https://github.com/zhekasystema/photo-rows/releases) и установите через «Плагины → Добавить новый → Загрузить», или скопируйте папку `photo-rows` в `wp-content/plugins/`.
+1. Скачайте zip из [Releases](https://github.com/zhekasystema/wp-photo-rows/releases) и установите через «Плагины → Добавить новый → Загрузить», или скопируйте папку `photo-rows` в `wp-content/plugins/`.
 2. Активируйте и откройте статью с несколькими фото подряд. Если на сайте кэш страниц, сбросьте его.
 
 ### Лицензия
@@ -64,7 +64,7 @@ The editor text is in Russian.
 
 ### Installation
 
-Download the zip from [Releases](https://github.com/zhekasystema/photo-rows/releases) and upload it in Plugins → Add New, or copy the `photo-rows` folder to `wp-content/plugins/`, then activate.
+Download the zip from [Releases](https://github.com/zhekasystema/wp-photo-rows/releases) and upload it in Plugins → Add New, or copy the `photo-rows` folder to `wp-content/plugins/`, then activate.
 
 ### License
 
